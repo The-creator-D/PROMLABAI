@@ -10,9 +10,9 @@
 
 ## Free image editing and local AI image generation
 
-PROMLABAI combines a free browser image editor with FLUX.2 [klein] 4B image generation, Real-ESRGAN restoration and GPU-powered editing. Generate on a compatible computer or send jobs to its GPU from your phone or tablet. PROMLABAI charges no generation credits when you use your own hardware.
+PROMLABAI combines a free browser image editor with FLUX.2 [klein] 4B image generation, Real-ESRGAN restoration and GPU-powered editing. Generate on a compatible computer or send jobs to its GPU from your phone or tablet. PROMLABAI charges no generation credits when you use your own hardware. The dedicated 3D Studio lets you visualize tattoo and skin artwork on anatomical body models.
 
-[Getting started](#getting-started) · [FAQ](#faq) · [Product announcement](https://github.com/The-creator-D/PROMLABAI/discussions/1)
+[Getting started](#getting-started) · [3D Studio](#3d-studio-for-anatomical-tattoo-and-skin-design) · [FAQ](#faq) · [Product news](CHANGELOG.md)
 
 ## Application Showcase
 
@@ -55,9 +55,15 @@ PROMLABAI combines a free browser image editor with FLUX.2 [klein] 4B image gene
 
 Generate images on compatible hardware with Fast, Normal and Advanced modes, resolutions from 512 to 2048 pixels and up to four reference images. Dedicated creative controls and unattended batches are available from desktop, tablet and mobile.
 
+## 3D Studio for anatomical tattoo and skin design
+
+Bring your own compatible 3D body models and visualize 2D artwork in PROMLABAI’s dedicated Studio. Tattoo artists, digital artists and 3D creators can use it to inspect artwork placement on an anatomical surface from different angles. The [3D Studio walkthrough](https://github.com/The-creator-D/PROMLABAI/discussions/2) shows approved sleeve and back examples.
+
+The free browser editor is available for preparing 2D artwork. The Studio’s public read-only preview lets you explore built-in body models and example placements. Editing, placing new artwork and importing compatible models require owner-authorized Studio access. [Request access or ask about model compatibility](mailto:support@promlabai.com).
+
 ## Exclusive Tools — Access by Request
 
-The 3D Studio has a public read-only preview for anatomical skin and tattoo design. Editing in 3D Studio, Advanced Elemental FX, Premium Patterns, Smart Selection and Smart Selection AI Edit require owner authorization. [Email support to request access](mailto:support@promlabai.com).
+3D Studio editing, Advanced Elemental FX, Premium Patterns, Smart Selection and Smart Selection AI Edit require owner authorization.
 
 ## Getting Started
 
@@ -74,7 +80,9 @@ The 3D Studio has a public read-only preview for anatomical skin and tattoo desi
 
 **How does remote generation work?** Keep the generating computer online with PROMLABAI and its companion available. Use the same account on your phone, tablet or second computer and choose which connected computer will process the job.
 
-**What is available in 3D Studio?** Anyone can explore the read-only preview. Ask [support](mailto:support@promlabai.com) for owner-authorized editing or other exclusive features.
+**What is available in 3D Studio?** Anyone can explore the public read-only preview. Ask [support](mailto:support@promlabai.com) for owner-authorized editing and custom body import.
+
+**Which custom body models can I import?** Use a self-contained glTF 2.0 binary **.glb** up to **64 MiB**. It needs one closed, connected, triangulated human-body mesh and one skin, the matching **163-joint Studio rig**, a non-overlapping **0–1 UV atlas**, and one torso-breadth position morph. The profile uses an upright, metre-scale A-pose and supports up to **120,000 triangles** and **360,000 vertices**. Supply the rigged mesh without textures, materials, animation, extensions, or linked files. [Read the walkthrough](https://github.com/The-creator-D/PROMLABAI/discussions/2) or [ask support about your export](mailto:support@promlabai.com).
 
 ## Community
 
