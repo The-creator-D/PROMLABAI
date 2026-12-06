@@ -1,4 +1,4 @@
-# PROMLABAI — PROMETHEUSLAB
+# PROMLABAI
 
 ### The right tool, in the right hands.
 
@@ -95,9 +95,9 @@ Use [GitHub Discussions](https://github.com/The-creator-D/PROMLABAI/discussions)
 
 ## Copyright
 
-© 2026 PROMETHEUSLAB. All rights reserved.
+© 2026 PROMLABAI. All rights reserved.
 
-PROMETHEUSLAB is a proprietary application. This repository provides public product information, documentation and community support. The application's proprietary source code and restricted implementations are not distributed here.
+PROMLABAI is a proprietary application. This repository provides public product information, documentation and community support. The application's proprietary source code and restricted implementations are not distributed here.
 
 Third-party components remain subject to their respective licenses.
 
