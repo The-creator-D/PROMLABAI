@@ -11,6 +11,15 @@
 ## Create Without Limits
 
 PROMETHEUSLAB is a creative platform combining image editing, local AI generation, remote GPU computing, automated batch creation and specialized tools for anatomical skin and tattoo design.
+## Application Showcase
+<img width="1917" height="1078" alt="Screenshot 2026-11-21 155838" src="https://github.com/user-attachments/assets/757bd413-ff49-4049-a792-d2c80ecfe578" />
+<img width="1280" height="720" alt="elements(1)" src="https://github.com/user-attachments/assets/c0cbf8c8-8301-4cba-adbb-c6a46646a02e" />
+<img width="1280" height="720" alt="elements(1)" src="https://github.com/user-attachments/assets/7a07ad5f-16ff-4241-9359-dc0979f52278" />
+<img width="1917" height="1078" alt="Screenshot 2026-11-21 154648" src="https://github.com/user-attachments/assets/fc17edf9-0086-4b65-8884-3bb487797a46" />
+<img width="922" height="2049" alt="df866df8-25f7-4f4f-8e03-9b117ca6fcef" src="https://github.com/user-attachments/assets/2b2fa591-7c49-4f7b-bc2b-d63b9552bfff" />
+<img width="922" height="2049" alt="d8d4589b-b098-4859-8098-6f0484181cdf" src="https://github.com/user-attachments/assets/d23d116f-f10e-4010-95b8-fe988f499c54" />
+<img width="922" height="2049" alt="dcfe89f9-712c-4267-8bd2-cc82d7bc6aa2" src="https://github.com/user-attachments/assets/e4616afa-0ab4-4b80-be2e-9e4adbad024c" />
+<img width="922" height="2049" alt="06e154d0-c523-4ce4-aecf-b9764619e63c" src="https://github.com/user-attachments/assets/4275731b-79e0-4390-bcce-c4a45c6fc7ca" />
 
 ## Free Features
 
