@@ -17,7 +17,7 @@ Use a phone or tablet to send a PROMLABAI generation job to a compatible compute
 
 <img alt="Mobile Remote AI panel with the prompt field and generation controls" width="360" src="https://github.com/user-attachments/assets/d23d116f-f10e-4010-95b8-fe988f499c54" />
 
-Once a single job works, use batch generation for variations. PROMLABAI can automatically save PNGs with random seeds during unattended local and remote batches.
+Once a single job works, use batch generation for variations. PROMLABAI can automatically save PNGs with random seeds during unattended local and remote batches. See the [mobile FLUX.2 workflow screenshot](showcases/README.md#mobile-remote-flux2-on-your-own-gpu) for the controls on a phone.
 
 ## Edit the result and explore placement
 

@@ -57,7 +57,7 @@ Generate images on compatible hardware with Fast, Normal and Advanced modes, res
 
 ## 3D Studio for anatomical tattoo and skin design
 
-Bring your own compatible 3D body models and visualize 2D artwork in PROMLABAI’s dedicated Studio. Tattoo artists, digital artists and 3D creators can use it to inspect artwork placement on an anatomical surface from different angles. The [3D Studio walkthrough](https://github.com/The-creator-D/PROMLABAI/discussions/2) shows approved sleeve and back examples.
+Bring your own compatible 3D body models and visualize 2D artwork in PROMLABAI’s dedicated Studio. Tattoo artists, digital artists and 3D creators can use it to inspect artwork placement on an anatomical surface from different angles. The [3D Studio walkthrough](https://github.com/The-creator-D/PROMLABAI/discussions/2) shows approved sleeve and back examples. See the [anatomical tattoo placement showcase](showcases/README.md#anatomical-3d-tattoo-placement) for the Studio preview and custom-model access requirements.
 
 The free browser editor is available for preparing 2D artwork. The Studio’s public read-only preview lets you explore built-in body models and example placements. Editing, placing new artwork and importing compatible models require owner-authorized Studio access. [Request access or ask about model compatibility](mailto:support@promlabai.com).
 
