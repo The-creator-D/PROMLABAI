@@ -12,7 +12,7 @@
 
 PROMLABAI combines a free browser image editor with FLUX.2 [klein] 4B image generation, Real-ESRGAN restoration and GPU-powered editing. Generate on a compatible computer or send jobs to its GPU from your phone or tablet. PROMLABAI charges no generation credits when you use your own hardware. The dedicated 3D Studio lets you visualize tattoo and skin artwork on anatomical body models.
 
-[Getting started](#getting-started) · [3D Studio](#3d-studio-for-anatomical-tattoo-and-skin-design) · [FAQ](#faq) · [Product news](CHANGELOG.md)
+[Getting started](#getting-started) · [Mobile remote AI guide](REMOTE-AI.md) · [3D Studio](#3d-studio-for-anatomical-tattoo-and-skin-design) · [FAQ](#faq) · [Product news](CHANGELOG.md)
 
 ## Application Showcase
 
